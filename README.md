@@ -2,7 +2,7 @@ Clockrot is a Desktop Reminders Program. No account. No subscription. No interne
 
 Current Version 1.2.0 as of writing, awaiting Certification to Microsoft Store.
 
-Features I am working on - Planned For Version 1.3.0:
+### Features I am working on - Planned For Version 1.3.0:
 
 **App Appearance (Day/Night/Custom RGB or Hex)**
 
