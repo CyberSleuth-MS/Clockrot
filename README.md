@@ -28,7 +28,7 @@ Progress: **Completed**
 Progress: **Work In Progress**
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/Custom-Sound-SFX-v1-3-0.png">
 
-### Credits For "Clockrot Default" Sound Effects:
+Credits For "Clockrot Default" Sound Effects:
 - Made using Python for Audio Synthesis
 - No External Audio Files Used
 - Libraries Used: ``math``, ``random``, ``array``, ``wave``
