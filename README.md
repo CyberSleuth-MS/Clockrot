@@ -26,6 +26,7 @@ Progress: **Completed**
 - Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 
 Progress: **Work In Progress**
+<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/Custom-Sound-SFX-v1-3-0.png">
 
 ### Credits For "Clockrot Default" Sound Effects:
 
