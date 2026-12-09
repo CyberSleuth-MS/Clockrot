@@ -7,6 +7,9 @@ Versions 1.0.0 and 1.1.0 are unavailable due to MSIX versioning
 Version 1.2.0 was the first version on GitHub. PRIVACY.md is updated for Version 1.2.0 as of writing.
 Version 1.2.0 is awaiting Certification to Microsoft Store.
 
+### Current - Version 1.2.0
+- App awaiting publishing
+
 ### Features I am working on - Planned For Version 1.3.0:
 
 **App Appearance**
