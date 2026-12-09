@@ -1,18 +1,18 @@
 Clockrot is a Desktop Reminders Program. No account. No subscription. No internet requirement. No ads or tracking. No data collected by me. Your reminders stay on your PC.
 
-# Features I am working on
-Current Version 1.2.0 as of writing
+Current Version 1.2.0 as of writing, awaiting Certification to Microsoft Store.
 
-Planned For Version 1.3.0:
+### Features I am working on - Planned For Version 1.3.0:
 
-App Appearance (Day/Night/Custom RGB or Hex)
+**App Appearance (Day/Night/Custom RGB or Hex)**
 
-Progress: Completed, but not yet published to Microsoft Store
+Progress: **Completed, but not yet published to Microsoft Store**
 
-Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)
+**Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)**
 
-Progress: Work In Progress
-Requires modifying PRIVACY.md
+Progress: **Work In Progress**
+Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 
-Credits For "Clockrot Default" Sound Effects:
-Currently as of writing, made using Python for Audio Synthesis. No External Audio Files Used.
+### Credits For "Clockrot Default" Sound Effects:
+Currently as of writing, made using Python for Audio Synthesis.
+No External Audio Files Used.
