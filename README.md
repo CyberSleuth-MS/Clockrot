@@ -12,7 +12,7 @@ Versions 1.0.0 and 1.1.0 are unavailable due to MSIX versioning
 
 ### Features I am working on - Planned For Version 1.3.0:
 
-► **App Appearance**
+► **App Appearance** ◄
 - Added Theme Templates: Day, Night
 - Added Theme Custom: RGB/Hex Color
 - Add Navigation tabs, Scroll bar
@@ -22,7 +22,7 @@ Progress: **Completed**
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0-Day.png">
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0-Night.png">
 
-**Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)**
+► **Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)** ◄
 - Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 
 Progress: **Work In Progress**
@@ -33,7 +33,7 @@ Progress: **Work In Progress**
 - No External Audio Files Used
 - Libraries Used: ``math``, ``random``, ``array``, ``wave``
 
-**Reporting Problems**
+► **Reporting Problems** ◄
 
 Progress: **Completed**
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/Report-A-Problem-v1-3-0.png">
