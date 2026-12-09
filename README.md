@@ -17,9 +17,8 @@ Progress: **Completed**
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0-Night.png">
 
 **Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)**
-
+- Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 Progress: **Work In Progress**
-Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 
 ### Credits For "Clockrot Default" Sound Effects:
 
