@@ -12,7 +12,7 @@ Versions 1.0.0 and 1.1.0 are unavailable due to MSIX versioning
 
 ### Features I am working on - Planned For Version 1.3.0:
 
-**) App Appearance**
+**App Appearance**
 - Added Theme Templates: Day, Night
 - Added Theme Custom: RGB/Hex Color
 - Add Navigation tabs, Scroll bar
