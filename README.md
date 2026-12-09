@@ -1,4 +1,4 @@
-**Clockrot Desktop Reminders** is a Reminders Program right on your Windows desktop. No account. No subscription. No internet requirement. No ads or tracking. No data collected by me. Your reminders stay on your PC.
+**Clockrot Desktop Reminders** is a Reminders Program right on your Windows desktop. No account sign-up required. No subscription. No internet requirement. No ads or tracking. No data collected by me. Your reminders stay on your PC.
 
 Version 1.2.0 was the first version on GitHub. PRIVACY.md is at Version 1.2.0 as of writing.
 Version 1.2.0 is awaiting Certification to Microsoft Store.
