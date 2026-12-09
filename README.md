@@ -34,6 +34,7 @@ Progress: **Work In Progress**
 - Libraries Used: ``math``, ``random``, ``array``, ``wave``
 
 ► **Reporting Problems** ◄
+- Takes you to my [Issues page on GitHub](https://github.com/CyberSleuth-MS/Clockrot/issues)
 
 Progress: **Completed**
 <img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/Report-A-Problem-v1-3-0.png">
