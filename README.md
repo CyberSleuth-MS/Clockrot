@@ -14,5 +14,6 @@ Progress: **Work In Progress**
 Requires slightly modifying PRIVACY.md (Awaiting Version 1.2.0 Certification before I can move to Version 1.3.0)
 
 ### Credits For "Clockrot Default" Sound Effects:
+
 Currently as of writing, made using Python for Audio Synthesis.
 No External Audio Files Used.
