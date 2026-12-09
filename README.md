@@ -7,7 +7,9 @@ Version 1.2.0 is awaiting Certification to Microsoft Store.
 
 ### Features I am working on - Planned For Version 1.3.0:
 
-**App Appearance (Day/Night/Custom RGB or Hex)**
+**App Appearance**
+- Added Theme Templates: Day, Night
+- Added Theme Custom: RGB/Hex Color
 - Add Navigation tabs, Scroll bar
 - Navigation can be done easily with [Left Arrow] and [Right Arrow] Keys. It is always displayed so you can see what comes next at a glance when navigating.
 Progress: **Completed**
