@@ -13,7 +13,8 @@ Version 1.2.0 is awaiting Certification to Microsoft Store.
 - Add Navigation tabs, Scroll bar
 - Navigation can be done easily with [Left Arrow] and [Right Arrow] Keys. It is always displayed so you can see what comes next at a glance when navigating.
 Progress: **Completed**
-<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0.png">
+<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0-Day.png">
+<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0-Night.png">
 
 **Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)**
 
