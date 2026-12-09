@@ -10,6 +10,7 @@ Version 1.2.0 is awaiting Certification to Microsoft Store.
 **App Appearance (Day/Night/Custom RGB or Hex)**
 
 Progress: **Completed, but not yet published to Microsoft Store**
+<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/App-Appearance-v1-3-0.png">
 
 **Custom Sound SFX for when the Clocks/Timers finish (AKA Sounds Per Reminder Type)**
 
