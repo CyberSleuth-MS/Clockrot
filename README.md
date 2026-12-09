@@ -1,6 +1,7 @@
 Clockrot is a Desktop Reminders Program. No account. No subscription. No internet requirement. No ads or tracking. No data collected by me. Your reminders stay on your PC.
 
-Current Version 1.2.0 as of writing, awaiting Certification to Microsoft Store.
+Version 1.2.0 was the first version on GitHub. PRIVACY.md is at Version 1.2.0 as of writing.
+Version 1.2.0 is awaiting Certification to Microsoft Store.
 
 ### Features I am working on - Planned For Version 1.3.0:
 
