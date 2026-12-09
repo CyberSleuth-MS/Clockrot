@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/CyberSleuth-MS/Clockrot/main/github-images/header-Clockrot-Desktop-Reminders-1200x200.png">
+
 **Clockrot Desktop Reminders** is a Reminders Program right on your Windows desktop. No account sign-up required. No subscription. No internet requirement. No ads or tracking. No data collected by me. Your reminders stay on your PC.
 
 Version 1.2.0 was the first version on GitHub. PRIVACY.md is at Version 1.2.0 as of writing.
