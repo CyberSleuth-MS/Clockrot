@@ -26,7 +26,7 @@ If you tell a reminder to open a program, file or website, the app opens it at t
 
 The About window has buttons to report a problem on GitHub and to review the app in the Microsoft Store, and its pages contain web links. They open only when you click them.
 
-## Your control
+## Your Control
 
 - **Reminders:** you can edit or delete them in the app. Finished and deleted reminders stay in the history until you clear it.
 - **History:** **Clear history**, on the History page, erases the history along with finished and deleted reminders. One whose clock is still on your desktop is kept until you next clear the history after closing it. Before version 1.3.0, clearing the history left finished and deleted reminders in the app's data file. Version 1.3.0 erases those when it starts.
