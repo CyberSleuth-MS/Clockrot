@@ -1,4 +1,4 @@
-# Privacy policy for Clockrot Desktop Reminders
+# Privacy Policy for Clockrot Desktop Reminders
 
 Last updated: December 17, 2026
 
